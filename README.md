@@ -2,6 +2,16 @@
 
 This repository hosts public documents, policies, and notes by [Tal Rosner](https://github.com/RosnerTal).
 
+## AutoIL Release Notes & Compliance Documents
+
+Official public release notes and Google Play Store compliance documents for the **AutoIL** Android app (`com.talapp.autoil`):
+
+- 🚀 **[AutoIL Release Notes](AutoIL/RELEASE_NOTES.md)**: Version history and feature highlights (English & Hebrew).
+- 🔒 **[AutoIL Privacy Policy](AutoIL/privacy-policy.html)**: Official privacy policy (`https://raw.githack.com/RosnerTal/notes/main/AutoIL/privacy-policy.html`).
+- 🌐 **[AutoIL Portal](AutoIL/index.html)**: Public landing page.
+
+---
+
 ## MapMe Google Play Compliance Documents
 
 The official Google Play Store compliance documents for the **MapMe** Android app (`com.talapp.mapme`):
