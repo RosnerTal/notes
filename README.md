@@ -2,6 +2,15 @@
 
 This repository hosts public documents, policies, and notes by [Tal Rosner](https://github.com/RosnerTal).
 
+## KentekenPro Release Notes & Compliance Documents
+
+Official public release notes and Google Play Store compliance documents for the **KentekenPro** Dutch vehicle lookup Android app (`com.talapp.kentekenpro`):
+
+- 🚀 **[KentekenPro Release Notes](KentekenPro/RELEASE_NOTES.md)**: Version history and feature highlights.
+- 🔒 **[KentekenPro Privacy Policy](KentekenPro/privacy-policy.html)**: Official privacy policy (`https://raw.githack.com/RosnerTal/notes/main/KentekenPro/privacy-policy.html`).
+
+---
+
 ## AutoIL Release Notes & Compliance Documents
 
 Official public release notes and Google Play Store compliance documents for the **AutoIL** Android app (`com.talapp.autoil`):
